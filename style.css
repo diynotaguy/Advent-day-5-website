@@ -16,8 +16,17 @@ footer p, figcaption {
     margin: 4px 0;
 }
 
+p {
+    font-size: 25px;
+}
+
+figcaption {
+    font-size: 25px;
+}
+
 h2 {
     color: black;
+    font-size: 160%;
 }
 
 aside {
